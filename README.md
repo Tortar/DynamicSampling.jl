@@ -1,3 +1,9 @@
+
+# DEPRECATED
+
+This package is deprecated in favour of [WeightVectors.jl](https://github.com/LilithHafner/WeightVectors.jl) which offers 
+higher performance and numerical stability.
+
 # DynamicSampling.jl
 
 [![CI](https://github.com/Tortar/DynamicSampling.jl/workflows/CI/badge.svg)](https://github.com/Tortar/DynamicSampling.jl/actions?query=workflow%3ACI)
